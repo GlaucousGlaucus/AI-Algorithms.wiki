@@ -260,8 +260,8 @@ if __name__ == '__main__':
 ['Arad', 'Sibiu', 'Rimnicu Vilcea', 'Pitesti', 'Bucharest']
 ['Arad', 'Sibiu', 'Rimnicu Vilcea', 'Pitesti', 'Bucharest']
 418
-['A', 'C', 'B', 'D']
-11
+['A', 'B', 'D']
+6
 
 [Exit Code: 0]
 
